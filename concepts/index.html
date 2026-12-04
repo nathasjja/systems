@@ -7,7 +7,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta name="description" content="Four working concepts for Bali businesses: a restaurant site, a fitness studio site, a salon app and a vet clinic app. Put your name on one, use both sides of it, and see the cost, build time and what it saves.">
+<meta name="description" content="Five working concepts for Bali businesses: a restaurant site, a fitness studio site, a salon app, a vet clinic app and a ready-made day spa app. Put your name on one, use both sides of it, and see the cost, build time and what it saves.">
 <meta name="theme-color" content="#15130F">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KRIYĀ Systems">
@@ -88,7 +88,7 @@ main:focus{outline:none}
 .namefield button[hidden]{display:none}
 
 /* concept picker cards */
-.picks{margin-top:48px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.picks{margin-top:48px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .pick{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:360px;padding:18px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--deep);text-align:left;color:#fff;isolation:isolate;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
 .pick:hover{transform:translateY(-2px)}
 .pick img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s var(--ease)}
@@ -563,11 +563,64 @@ details.v-hist li span{color:var(--muted)}
 .switch[aria-checked="true"] .knob{background:#1F2A24}
 .switch[aria-checked="true"] .knob::after{transform:translateX(18px)}
 
+
+/* ---------- 5. Day spa: the ready-made app in spa/, shown in a phone ---------- */
+.wm-spa{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.03em;text-transform:lowercase}
+.th-spa{--cream:#F6F1EA;--ink:#1D2721;--muted:#626A63;--ln:rgba(29,39,33,.14)}
+.spa-screen{background:#F6F1EA}
+.spa-frame{flex:1;display:block;width:100%;height:100%;border:0;background:#F6F1EA}
+.tp-spa{background:var(--cream);color:var(--ink);font-family:Manrope,"DM Sans",system-ui,sans-serif}
+.tp-spa h4{font:400 30px/1.05 Fraunces,Georgia,serif;letter-spacing:-.02em;text-transform:lowercase}
+.tp-spa h4[data-long]{font-size:24px}
+.tp-spa .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tp-spa .tile{background:#fff;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:3px;min-width:0;box-shadow:0 1px 2px rgba(29,39,33,.06)}
+.tp-spa .tile small{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.tp-spa .tile b{font:400 19px/1.1 Fraunces,Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-spa .sec{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tp-spa .list{display:flex;flex-direction:column;gap:8px}
+.tp-spa .ap{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 12px;border-radius:16px;background:#fff;box-shadow:0 1px 2px rgba(29,39,33,.06)}
+.tp-spa .ap time{font-size:12px;font-weight:600;color:var(--muted)}
+.tp-spa .ap b{font-weight:700;font-size:14px}
+.tp-spa .ap small{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp-spa .stb{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--ln);background:transparent;font-size:11px;font-weight:700}
+.tp-spa .stb.Arrived{background:var(--acc);color:var(--acc-ink)!important;border-color:var(--acc)}
+.tp-spa .stb.Done{background:#E7E1D7;color:#6F685D!important;border-color:transparent}
+.tp-spa .lt{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:14px;border:1px dashed var(--ln);font-size:12.5px}
+.tp-spa .lt small{display:block;color:var(--muted)}
+.tp-spa .none{font-size:12.5px;color:var(--muted)}
+.mine{margin-top:32px;border:1px solid var(--line);border-radius:24px;padding:24px;background:var(--surface)}
+.mine-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px 24px;flex-wrap:wrap}
+.mine-head h3{font-family:var(--display);font-size:clamp(24px,2.4vw,30px);margin-top:6px}
+.mine-head p{color:var(--sub);margin-top:6px;max-width:60ch}
+.mine-acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn.sm{min-height:44px;padding:0 16px;font-size:14px}
+.mine-grid{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:24px 36px;margin-top:22px}
+.mine-col{display:flex;flex-direction:column;gap:18px;min-width:0}
+.mine .hrs{display:flex;align-items:center;gap:8px;color:var(--sub)}
+.mine select,.mine input[type=text],.mine input[type=number]{height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--deep);color:var(--text);font:inherit;font-size:15px;min-width:0}
+.mine select:focus,.mine input:focus{outline:none;border-color:var(--signal)}
+.mine .seg button[aria-pressed="true"]{background:var(--raise);color:var(--text)}
+.mine-note{font-size:13px;color:var(--faint);line-height:1.5}
+.menu-ed{list-style:none;margin:0;padding:0 4px 0 0;display:flex;flex-direction:column;gap:6px;max-height:440px;overflow:auto}
+.menu-ed li{display:grid;grid-template-columns:minmax(0,1fr) 150px 36px;gap:10px;align-items:center;padding:8px 10px;border-radius:14px;background:var(--deep);border:1px solid var(--line)}
+.menu-ed li.off{opacity:.55}
+.menu-ed .chk{display:flex;align-items:center;gap:10px;min-width:0;cursor:pointer}
+.menu-ed .chk input{width:20px;height:20px;accent-color:var(--signal);flex:none}
+.menu-ed .chk span{min-width:0}
+.menu-ed .chk b{display:block;font-weight:600;font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu-ed .chk small{display:block;font-family:var(--mono);font-size:11.5px;color:var(--faint)}
+.menu-ed .pz{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;color:var(--faint)}
+.menu-ed .pz input{width:100%}
+.menu-ed .rm{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--sub);display:grid;place-items:center;cursor:pointer}
+.menu-ed .rm:hover{border-color:var(--text);color:var(--text)}
+.add-svc{display:grid;grid-template-columns:minmax(0,1.6fr) 96px 130px 120px auto;gap:8px;margin-top:10px}
+.add-err{font-size:13px;color:var(--flag);min-height:1em}
+
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
 @media (max-width:1180px){
-  .picks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .picks{grid-template-columns:repeat(3,minmax(0,1fr))}
   .stage{grid-template-columns:minmax(0,1fr) 40px 300px;padding:20px}
   .stage.apps{grid-template-columns:320px 80px 320px}
   .rc{grid-template-columns:minmax(0,1fr)}
@@ -581,6 +634,11 @@ details.v-hist li span{color:var(--muted)}
   .bview{height:600px}
   .method-grid{grid-template-columns:minmax(0,1fr);gap:24px}
   .ba{grid-template-columns:minmax(0,1fr)}
+  .picks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pick:last-child:nth-child(odd){grid-column:1/-1}
+  .mine-grid{grid-template-columns:minmax(0,1fr)}
+  .add-svc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .add-svc [name=n]{grid-column:1/-1}
 }
 @media (max-width:560px){
   .hero{padding-top:118px}
@@ -596,6 +654,11 @@ details.v-hist li span{color:var(--muted)}
   .tools,.tools .field{width:100%}
   .screen{height:620px}
   .sideswitch .seg{width:100%}.sideswitch .seg button{flex:1;padding:0 8px;font-size:13px}
+  .mine{padding:18px}
+  .menu-ed li{grid-template-columns:minmax(0,1fr) 32px;gap:8px;padding:10px}
+  .menu-ed .chk{grid-column:1/-1}
+  .menu-ed .pz{max-width:180px;padding-left:30px}
+  .menu-ed .rm{width:32px;height:32px}
 }
 </style>
 </head>
@@ -617,7 +680,7 @@ details.v-hist li span{color:var(--muted)}
     <div class="hero-head" data-enter>
       <span class="label">Concepts · try before you build</span>
       <h1 id="h1">See it with your name on it</h1>
-      <p class="lead">Four working samples for Bali businesses. Type your name, pick one, and use it from both sides: what your customers see, and what your team sees a second later.</p>
+      <p class="lead">Five working samples for Bali businesses. Type your name, pick one, and use it from both sides: what your customers see, and what your team sees a second later.</p>
       <div class="namebox">
         <label for="biz"><span>What’s your business called?</span></label>
         <div class="namefield">
@@ -652,6 +715,7 @@ details.v-hist li span{color:var(--muted)}
       <div class="side team" role="region" id="side-t"><div class="side-l"><b id="t-l"></b><span class="dot" aria-hidden="true"></span></div><div id="t"></div></div>
     </div>
     <p class="hint" id="hint"></p>
+    <div class="mine" id="mine" hidden></div>
     <p class="sr" role="status" aria-live="polite" id="announce"></p>
   </div>
 </section>
@@ -671,7 +735,7 @@ details.v-hist li span{color:var(--muted)}
       <div>
         <div class="stats">
           <div class="stat"><span>Estimated build</span><b id="n-price">–</b><small id="n-price2"></small></div>
-          <div class="stat"><span>Build time</span><b id="n-time">–</b><small>kick-off to launch, one feedback week</small></div>
+          <div class="stat"><span>Build time</span><b id="n-time">–</b><small id="n-time2">kick-off to launch, one feedback week</small></div>
           <div class="stat good"><span>Team time saved</span><b id="n-hours">–</b><small id="n-hours2"></small></div>
           <div class="stat good"><span>Worth each month</span><b id="n-value">–</b><small id="n-value2"></small></div>
           <div class="stat wide"><div class="pay"><span>Pays for itself in</span><b class="mono" id="n-pay">–</b></div><div class="track" aria-hidden="true"><i id="n-bar"></i></div><div class="scale" aria-hidden="true"><span>0</span><span>12</span><span>24 months</span></div><small id="n-care" style="margin-top:6px"></small></div>
@@ -720,6 +784,7 @@ details.v-hist li span{color:var(--muted)}
 </section>
 </main>
 
+<script src="spa/js/settings.js?v=4"></script>
 <script>
 (function(){
 "use strict";
@@ -748,7 +813,8 @@ var PH={
  vBern:["1730677769210-7b5a39d0635e","Bernese mountain dog with its tongue out on a sunny lawn"],
  vGinger:["1596854372745-0906a0593bca","Ginger cat stretching against a yellow wall"],
  vWhite:["1536589961747-e239b2abbec2","White and ginger cat looking up"],
- vTabby:["1583795128727-6ec3642408f8","Tabby cat with green eyes"]
+ vTabby:["1583795128727-6ec3642408f8","Tabby cat with green eyes"],
+ spaHero:["1600334129128-685c5582fd35","Hot stone massage on a table scattered with white flowers"]
 };
 function U(id,w,h){return "https://images.unsplash.com/photo-"+id+"?auto=format&fit=crop&w="+w+(h?"&h="+h:"")+"&q=70"}
 function pic(k,w,h,o){o=o||{};var p=PH[k];return '<img src="'+U(p[0],w,h)+'" srcset="'+U(p[0],w,h)+' 1x, '+U(p[0],w*2,h?h*2:0)+' 2x" width="'+w+'" height="'+(h||Math.round(w*.66))+'" alt="'+esc(o.alt!=null?o.alt:p[1])+'" loading="'+(o.eager?"eager":"lazy")+'" decoding="async"'+(o.pos?' style="object-position:'+o.pos+'"':'')+'>'}
@@ -756,6 +822,8 @@ function pic(k,w,h,o){o=o||{};var p=PH[k];return '<img src="'+U(p[0],w,h)+'" src
 /* ---------------- pricing: same defaults as the KRIYĀ Proposal Tool ---------------- */
 var S={fx:17900,rateUSD:40,localPct:50,bufferPct:3,roundIDR:250000,roundUSD:50,lineIDR:25000,lineUSD:5,staffIDR:40000,staffUSD:25,weeklyHours:14,reviewWeeks:1};
 var SHOW_IDR=true; /* false shows USD only, to keep rupiah rates private */
+/* A ready-made app is set up, not built: its build parts take this share of the usual hours. */
+var READY_SHARE=.5;
 var TEAM=[{l:"1–3",m:.4},{l:"4–10",m:1},{l:"11–25",m:1.8},{l:"26+",m:3}];
 var LIB={
  disc:{n:"Discovery & scoping",h:2},pm:{n:"Project management",h:2},
@@ -768,10 +836,11 @@ var LIB={
  cms:{n:"Content editor",h:4,s:4,u:25},db:{n:"Database",h:6},auth:{n:"Logins & roles",h:3,s:1},privacy:{n:"Spam & privacy (UU PDP)",h:1,s:1},
  reports:{n:"Reports & exports",h:4,s:4},kpi:{n:"Impact dashboard",h:3,s:2},analytics:{n:"Analytics",h:.5,s:1},backup:{n:"Automated backups",h:1,s:1},
  qa:{n:"Testing on real devices",h:2},deploy:{n:"Hosting & go-live",h:1},manual:{n:"Plain-language manual",h:3,s:2},training:{n:"Team training",h:1.5,s:2},
+ loyalty:{n:"Rewards & points",h:3,s:2},gifts:{n:"Gift cards",h:3,s:2},
  care:{n:"Monthly care plan",h:3,rec:1},domain:{n:"Domain, first year",cost:20}
 };
 
-/* ---------------- the four concepts ---------------- */
+/* ---------------- the concepts ---------------- */
 var C=[
  {id:"dining",tab:"Restaurant",kind:"Website",name:"Sora",photo:"dHero",web:1,
   pal:[["Gold","#C8A96A"],["Jade","#6E9C8A"],["Oxblood","#A0443A"],["Ivory","#E9E2D6"]],
@@ -808,17 +877,28 @@ var C=[
   hint:"Try it: book Mochi’s rabies jab on the left, then offer a time on the right.",
   ba:[["Paper cards checked by hand for what’s due","Due and overdue flagged on their own"],["Reminders typed one owner at a time","Sent every morning, automatically"],["“When was Mochi’s last jab?”","The whole history on the owner’s phone"]],
   core:[["disc"],["pm"],["bookpage"],["crm",1,"Pet & owner records"],["followup",1,"Vaccine reminders"],["notify"],["calsync"],["db"],["auth"],["privacy"],["qa"],["deploy"],["manual"],["training"]],
-  opt:[["portal",1,"Owner portal"],["reports"],["backup"],["care"]]}
+  opt:[["portal",1,"Owner portal"],["reports"],["backup"],["care"]]},
+ {id:"spa",tab:"Day spa",kind:"Ready-made app",name:"Tenang",photo:"spaHero",ready:READY_SHARE,
+  pal:[["Forest","#2F4A3A"],["Clay","#9C5B3B"],["Plum","#5E3346"],["Ocean","#2D4B6B"]],
+  title:"A spa app that’s ready before you are",
+  fix:"Guests pick how they want to feel, tap a time and confirm. Your front desk sees it a second later. It’s one ready-made app: your name, colour, menu, prices and hours go in, and it’s live in days.",
+  g:"Your guest’s phone",t:"Your front desk’s phone",
+  hint:"Try it: tap a time on the left and confirm, then mark the guest arrived on the right. Change the menu, prices and hours below.",
+  ba:[["Bookings by DM, one message at a time","Guests book an open time in two taps"],["Empty rooms nobody hears about","Last-minute openings offered at a discount"],["Regulars forget to come back","A rebook offer on every confirmation"]],
+  core:[["disc"],["pm"],["bookpage",1,"Two-tap booking"],["calsync"],["crm",1,"Guest visits & history"],["followup",1,"Rebook offers"],["dash",1,"Front desk schedule"],["notify"],["db"],["privacy"],["qa"],["deploy"],["manual"],["training"]],
+  opt:[["loyalty"],["portal",1,"Memberships"],["gifts"],["care"]]}
 ];
 var IDX={};C.forEach(function(c,i){IDX[c.id]=i});
 
 /* ---------------- state ---------------- */
-var st={c:0,name:"",team:1,cur:"IDR",acc:{},add:{},show:"guest"};
+var SPA_DEF={open:"09:00",close:"20:00",cur:"IDR",first:20,off:{},price:{},extra:[]};
+function spaFresh(){return JSON.parse(JSON.stringify(SPA_DEF))}
+var st={c:0,name:"",team:1,cur:"IDR",acc:{},add:{},show:"guest",spa:spaFresh()};
 C.forEach(function(c){st.acc[c.id]=c.pal[0][1];st.add[c.id]={}});
 function canStore(){return !!(window.KriyaConsent&&window.KriyaConsent.allows())}
-function load(){try{var s=JSON.parse(localStorage.getItem("kriya_concepts")||"null");if(s&&s.v===2){["name","team","cur","acc","add","c"].forEach(function(k){if(s[k]!=null)st[k]=s[k]})}}catch(e){}
+function load(){try{var s=JSON.parse(localStorage.getItem("kriya_concepts")||"null");if(s&&s.v===2){["name","team","cur","acc","add","c"].forEach(function(k){if(s[k]!=null)st[k]=s[k]});if(s.spa&&typeof s.spa==="object")st.spa=Object.assign(spaFresh(),s.spa)}}catch(e){}
   C.forEach(function(c){if(!c.pal.some(function(p){return p[1]===st.acc[c.id]}))st.acc[c.id]=c.pal[0][1];if(!st.add[c.id])st.add[c.id]={}});if(!C[st.c])st.c=0}
-function persist(){if(!canStore())return;try{localStorage.setItem("kriya_concepts",JSON.stringify({v:2,c:st.c,name:st.name,team:st.team,cur:st.cur,acc:st.acc,add:st.add}))}catch(e){}}
+function persist(){if(!canStore())return;try{localStorage.setItem("kriya_concepts",JSON.stringify({v:2,c:st.c,name:st.name,team:st.team,cur:st.cur,acc:st.acc,add:st.add,spa:st.spa}))}catch(e){}}
 try{if(localStorage.getItem("kriya_consent")==="all")load()}catch(e){}
 if(!SHOW_IDR)st.cur="USD";
 
@@ -832,7 +912,8 @@ function linePrice(m,q,cur){
 function items(ci){var c=C[ci],a=st.add[c.id]||{};return c.core.concat(c.opt.filter(function(o){return a[o[0]]}))}
 function calc(ci,cur){
   var t={one:0,monthly:0,hours:0,save:0,saveU:0};
-  items(ci).forEach(function(it){var m=LIB[it[0]],q=it[1]||1,v=linePrice(m,q,cur);
+  var share=C[ci].ready||1;
+  items(ci).forEach(function(it){var m=LIB[it[0]],q=(it[1]||1)*(m.cost||m.rec?1:share),v=linePrice(m,q,cur);
     if(m.rec)t.monthly+=v;else{t.one+=v;if(!m.cost)t.hours+=m.h*q}
     t.save+=(m.s||0);t.saveU+=(m.u||0)});
   t.total=rnd(t.one,cur==="USD"?S.roundUSD:S.roundIDR);
@@ -1114,6 +1195,131 @@ P.vet={
  }
 };
 
+/* ---------- 5. TENANG (day spa): the real ready-made app runs on the left ---------- */
+/* spa/js/settings.js is the app's own settings file; this page reads it for the menu
+   and sends changes to the app in the phone with postMessage. */
+var SPA=window.SPA_SETTINGS;
+var MCUR={IDR:{rate:1,locale:"id-ID",unit:10000,sym:"Rp"},USD:{rate:1/S.fx,locale:"en-US",unit:1,sym:"$"},AUD:{rate:1/11800,locale:"en-AU",unit:1,sym:"A$"}};
+var CAT_MOODS={Massage:["release","calm"],Facial:["glow"],Body:["glow","restore"],Thermal:["restore"],Mind:["calm"]};
+var CAT_ART={Massage:["#E8D5C0","#B98B6E","#4A3328"],Facial:["#FFE6CC","#F4B48C","#C0694A"],Body:["#FBE3E0","#EBAAA4","#9C5753"],Thermal:["#CFE0DD","#7FA7A2","#22413F"],Mind:["#D8D3EE","#9C92C8","#3D3566"]};
+var SPA_GUESTS=["Kadek","Emily","Wulan","Laura","Ketut","Sophie"];
+function spaCur(){return MCUR[st.spa.cur]||MCUR.IDR}
+/* A booking keeps the currency it was made in; the desk adds it up in today's currency. */
+function spaIn(v,cur){var from=MCUR[cur];return from&&cur!==st.spa.cur?v/from.rate*spaCur().rate:v}
+/* Base prices are in rupiah; other currencies are converted and rounded to tidy numbers. */
+function spaConv(base){var c=st.spa.cur,v=base*spaCur().rate;if(c==="IDR")return Math.max(5000,Math.round(v/5000)*5000);return v<20?Math.max(1,Math.round(v)):Math.round(v/5)*5}
+/* Gift cards read better in round amounts: 15, 30, 40, 60, 110. */
+function spaGift(base){if(st.spa.cur==="IDR")return spaConv(base);var v=base*spaCur().rate,step=v<50?5:v<200?10:50;return Math.max(step,Math.round(v/step)*step)}
+function spaMoney(v,short){var c=spaCur();try{return new Intl.NumberFormat(c.locale,{style:"currency",currency:st.spa.cur,maximumFractionDigits:0,notation:short&&v>=10000?"compact":"standard"}).format(v)}catch(e){return c.sym+" "+Math.round(v)}}
+function spaMin(hhmm){var p=String(hhmm).split(":");return (+p[0])*60+(+p[1]||0)}
+function spaClock(m){var h=Math.floor(m/60),mm=m%60;return ((h+11)%12+1)+":"+(mm<10?"0":"")+mm+" "+(h<12?"AM":"PM")}
+function spaAll(){return (SPA?SPA.services:[]).concat(st.spa.extra)}
+function spaMenu(){return spaAll().map(function(x){var o=Object.assign({},x);o.price=spaConv(st.spa.price[x.id]!=null?st.spa.price[x.id]:x.price);o.off=!!st.spa.off[x.id];return o})}
+function spaSettings(){var add=st.add.spa||{},cu=spaCur();
+  return {business:{name:nameOf(C[IDX.spa])},look:{brand:st.acc.spa},hours:{open:st.spa.open,close:st.spa.close},
+   money:{currency:st.spa.cur,locale:cu.locale,pointUnit:cu.unit},offers:{firstVisit:st.spa.first},
+   features:{rewards:!!add.loyalty,membership:!!add.portal,gifts:!!add.gifts,ownerDashboard:false},
+   services:spaMenu(),
+   addOns:SPA.addOns.map(function(a){return Object.assign({},a,{price:spaConv(a.price)})}),
+   membership:{plans:SPA.membership.plans.map(function(p){return Object.assign({},p,{price:spaConv(p.price)})})},
+   rewards:{redeem:SPA.rewards.redeem.map(function(r){return Object.assign({},r,{credit:spaConv(r.credit)})}),referral:{credit:spaConv(SPA.rewards.referral.credit),points:SPA.rewards.referral.points}},
+   gifts:{amounts:SPA.gifts.amounts.map(spaGift),start:spaGift(SPA.gifts.start)},
+   sample:{revenuePerHalfHour:spaConv(SPA.sample.revenuePerHalfHour)}}}
+function spaFrame(){return C[st.c].id==="spa"?$("g").querySelector(".spa-frame"):null}
+var PEER=location.origin&&location.origin!=="null"?location.origin:"*";
+function spaPost(m){var f=spaFrame();if(f&&f.contentWindow)f.contentWindow.postMessage(m,PEER)}
+var spaTimer=0;
+function spaSync(now){if(!SPA||C[st.c].id!=="spa")return;clearTimeout(spaTimer);var go=function(){spaPost({type:"spa:configure",settings:spaSettings()});paint("t","*")};if(now)go();else spaTimer=setTimeout(go,120)}
+/* The front desk's own day: a few sample guests, built from the current menu and team. */
+function spaSample(){var menu=spaMenu().filter(function(x){return !x.off}),open=spaMin(st.spa.open),close=spaMin(st.spa.close),out=[];
+  [0,90,210,330].forEach(function(off,i){var sv=menu[i%Math.max(1,menu.length)],m=open+off;if(!sv||m+sv.duration>close)return;
+   var th=SPA.therapists.filter(function(t){return t.skills.indexOf(sv.category)!==-1})[0]||SPA.therapists[0];
+   out.push({key:"s"+i,min:m,n:SPA_GUESTS[i],sv:sv.name,th:th.name.split(" ")[0],price:sv.price,def:i===0?"Done":i===1?"Arrived":"Booked"})});
+  return out}
+function spaToday(){var d=new Date();return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+P.spa={
+ init:function(){return {bk:[],seen:{},stat:{},last:null}},
+ shellG:function(){return '<div class="phone dev"><div class="screen spa-screen"><span class="island" aria-hidden="true"></span><div class="toasts" data-toasts aria-hidden="true"></div><iframe class="spa-frame" src="spa/?embed=1#/" title="The spa’s booking app"></iframe></div></div>'},
+ shellT:function(){return phone('<div class="tp tp-spa" data-r="desk"></div>')},
+ R:{
+  desk:function(s){
+   var today=spaToday(),live=s.bk.filter(function(b){return b.status!=="cancelled"});
+   var rows=spaSample().concat(live.filter(function(b){return b.date===today}).map(function(b){return {key:"b"+b.id,min:b.min,n:b.guest,sv:b.service,th:b.therapist.split(" ")[0],price:spaIn(b.total,b.currency),app:1,id:b.id,def:"Booked"}}));
+   rows.sort(function(a,b){return a.min-b.min});
+   var later=live.filter(function(b){return b.date!==today}).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:a.min-b.min});
+   var rev=rows.reduce(function(a,r){return a+r.price},0);
+   return '<div><span class="eyebrow">Front desk · Today</span><h4 style="margin-top:6px" data-name></h4></div>'+
+   '<div class="tiles"><div class="tile"><small>Guests</small><b>'+rows.length+'</b></div><div class="tile"><small>Revenue</small><b>'+spaMoney(rev,1)+'</b></div><div class="tile"><small>From app</small><b>'+live.length+'</b></div></div>'+
+   '<span class="sec">Today’s schedule</span><div class="list">'+(rows.length?rows.map(function(r){var stt=s.stat[r.key]||r.def;
+    return '<div class="ap'+(r.app&&s.last===r.id?" flash":"")+'"><time>'+spaClock(r.min)+'</time><span style="min-width:0"><b>'+esc(r.n)+'</b>'+(r.app?' <span class="tag" style="background:var(--acc);color:var(--acc-ink)">New</span>':'')+'<small>'+esc(r.sv)+' · '+esc(r.th)+'</small></span><button type="button" class="stb '+stt+'" data-k="st'+r.key+'" data-act="stat" data-v="'+r.key+'" aria-label="'+esc(r.n)+', '+stt+'. Move to the next status">'+stt+'</button></div>'}).join(""):'<p class="none">No one booked today yet.</p>')+'</div>'+
+   (later.length?'<span class="sec">Coming up, booked in the app</span><div class="list">'+later.map(function(b){return '<div class="lt'+(s.last===b.id?" flash":"")+'"><span><b>'+esc(b.guest)+'</b><small>'+esc(b.service)+' · '+esc(b.therapist.split(" ")[0])+'</small></span><span style="text-align:right">'+esc(b.day)+'<small>'+esc(b.time)+' · '+esc(b.price)+'</small></span></div>'}).join("")+'</div>':'')}
+ },
+ act:function(s,a,v){
+  if(a!=="stat")return {};
+  var order=["Booked","Arrived","Done"],row=null;
+  if(v[0]==="b")row=s.bk.filter(function(b){return "b"+b.id===v})[0];
+  var cur=s.stat[v]||(row?"Booked":(spaSample().filter(function(r){return r.key===v})[0]||{def:"Booked"}).def),nx=order[(order.indexOf(cur)+1)%3];
+  s.stat[v]=nx;
+  if(row&&nx==="Arrived")return {t:"*",focus:"st"+v,sync:"l",toast:{to:"g",title:nameOf(C[IDX.spa]),body:"Welcome in, "+row.guest.split(" ")[0]+". "+row.therapist.split(" ")[0]+" will be with you shortly."},say:"Marked as arrived. The guest got a welcome message."};
+  return {t:"*",focus:"st"+v}}
+};
+/* Bookings reported by the app in the phone. */
+function spaBookings(list){var s=PS.spa,news=null,gone=null,moved=list.some(function(b){return b.moved&&s.seen[b.id]&&s.seen[b.id]!=="cancelled"});
+  list.forEach(function(b){var was=s.seen[b.id];
+   if(!was&&b.status!=="cancelled"){news=b;s.last=b.id}
+   else if(was&&was!=="cancelled"&&b.status==="cancelled"&&!b.moved)gone=b;
+   s.seen[b.id]=b.status});
+  s.bk=list;
+  if(C[st.c].id!=="spa")return;
+  paint("t","*");
+  if(news){syncPulse("r");toast("t",{title:(moved?"Moved · ":"New booking · ")+news.service,body:news.guest+" · "+news.day+" "+news.time+" · "+news.price});say("The front desk can see the booking.")}
+  else if(gone){syncPulse("r");toast("t",{title:"Cancelled · "+gone.service,body:gone.day+" "+gone.time+" is open again"})}
+}
+addEventListener("message",function(e){var f=spaFrame();if(!f||e.source!==f.contentWindow||(PEER!=="*"&&e.origin!==PEER))return;var m=e.data||{};
+  if(m.type==="spa:ready"){PS.spa.bk=[];PS.spa.seen={};PS.spa.last=null;spaSync(true)}
+  if(m.type==="spa:bookings"&&Array.isArray(m.bookings))spaBookings(m.bookings)});
+
+/* "Make it yours": the settings a spa owner would hand over, changed live. */
+function renderMine(){var box=$("mine"),c=C[st.c];box.hidden=c.id!=="spa";if(box.hidden||!SPA)return;
+  var sp=st.spa,menu=spaMenu(),on=menu.filter(function(x){return !x.off}).length,cu=spaCur();
+  var cats=SPA.categories.filter(function(k){return SPA.therapists.some(function(t){return t.skills.indexOf(k)!==-1})});
+  var hours=function(a,b,v){var o="";for(var h=a;h<=b;h++){var t=(h<10?"0":"")+h+":00";o+='<option value="'+t+'"'+(t===v?" selected":"")+'>'+spaClock(h*60)+'</option>'}return o};
+  var seg=function(key,opts,cur){return '<div class="seg" role="group">'+opts.map(function(o){return '<button type="button" data-spa="'+key+'" data-v="'+o[0]+'" aria-pressed="'+(String(cur)===String(o[0]))+'">'+o[1]+'</button>'}).join("")+'</div>'};
+  box.innerHTML='<div class="mine-head"><div><span class="label">Ready-made · one app, any spa</span><h3>Make it yours</h3><p>Everything a spa changes lives in one settings file. Try it here: switch sessions on or off, change prices, add your own, set your hours. The app in the phone follows straight away.</p></div>'+
+   '<div class="mine-acts"><a class="btn ghost sm" href="spa/" target="_blank" rel="noopener">Open the app on its own ↗</a><button type="button" class="btn ghost sm" data-spa="reset">Start over</button></div></div>'+
+   '<div class="mine-grid"><div class="mine-col">'+
+    '<div class="field"><span id="sp-h">Opening hours</span><div class="hrs" role="group" aria-labelledby="sp-h"><select data-spa="open" aria-label="Opens at">'+hours(6,12,sp.open)+'</select><span>to</span><select data-spa="close" aria-label="Closes at">'+hours(15,23,sp.close)+'</select></div></div>'+
+    '<div class="field"><span>Menu prices in</span>'+seg("cur",[["IDR","IDR"],["USD","USD"],["AUD","AUD"]],sp.cur)+'</div>'+
+    '<div class="field"><span>First-visit offer</span>'+seg("first",[[0,"Off"],[10,"10%"],[15,"15%"],[20,"20%"]],sp.first)+'</div>'+
+    '<p class="mine-note">Your name and brand colour are set above. Rewards, memberships and gift cards switch on with the add-ons in the price below.</p>'+
+   '</div><div class="mine-col"><div class="field"><span>Menu · '+on+' of '+menu.length+' on</span>'+
+    '<ul class="menu-ed">'+menu.map(function(x){var mine=x.id.indexOf("my-")===0;return '<li class="'+(x.off?"off":"")+'"><label class="chk"><input type="checkbox" data-spa="on" data-id="'+esc(x.id)+'"'+(x.off?"":" checked")+'><span><b>'+esc(x.name)+'</b><small>'+x.duration+' min · '+esc(x.category)+'</small></span></label>'+
+     '<label class="pz"><span aria-hidden="true">'+cu.sym+'</span><input type="number" min="1" step="any" inputmode="decimal" data-spa="price" data-id="'+esc(x.id)+'" value="'+x.price+'" aria-label="Price of '+esc(x.name)+'"></label>'+
+     (mine?'<button type="button" class="rm" data-spa="rm" data-id="'+esc(x.id)+'" aria-label="Remove '+esc(x.name)+'">'+ICON.x+'</button>':'<span></span>')+'</li>'}).join("")+'</ul>'+
+    '<form class="add-svc" data-spa="add" novalidate><input type="text" name="n" maxlength="40" placeholder="Add a session, e.g. Lulur ritual" aria-label="New session name">'+
+     '<select name="d" aria-label="Length">'+[30,45,60,75,90,120].map(function(m){return '<option value="'+m+'"'+(m===60?" selected":"")+'>'+m+' min</option>'}).join("")+'</select>'+
+     '<input type="number" name="p" min="1" step="any" inputmode="decimal" placeholder="Price ('+cu.sym+')" aria-label="Price in '+st.spa.cur+'">'+
+     '<select name="k" aria-label="Type">'+cats.map(function(k){return '<option>'+esc(k)+'</option>'}).join("")+'</select>'+
+     '<button type="submit" class="btn primary sm">Add</button></form><p class="add-err" id="add-err" role="alert"></p></div></div></div>'}
+function spaChanged(full){persist();spaSync();updateWA();if(full)renderMine()}
+$("mine").addEventListener("click",function(e){var b=e.target.closest("button[data-spa]");if(!b)return;var k=b.getAttribute("data-spa"),v=b.getAttribute("data-v");
+  if(k==="cur"){st.spa.cur=v;spaChanged(1);$("mine").querySelector('[data-spa="cur"][data-v="'+v+'"]').focus()}
+  else if(k==="first"){st.spa.first=+v;spaChanged(1);$("mine").querySelector('[data-spa="first"][data-v="'+v+'"]').focus()}
+  else if(k==="rm"){var id=b.getAttribute("data-id");st.spa.extra=st.spa.extra.filter(function(x){return x.id!==id});delete st.spa.price[id];delete st.spa.off[id];spaChanged(1);say("Session removed.")}
+  else if(k==="reset"){var keep=st.spa;st.spa=spaFresh();if(!spaMenu().length)st.spa=keep;spaChanged(1);say("Back to the sample spa.")}});
+$("mine").addEventListener("change",function(e){var t=e.target,k=t.getAttribute("data-spa");if(!k)return;
+  if(k==="open"||k==="close"){st.spa[k]=t.value;if(spaMin(st.spa.close)-spaMin(st.spa.open)<240){if(k==="open")st.spa.close=("0"+Math.min(23,spaMin(st.spa.open)/60+4)).slice(-2)+":00";else st.spa.open=("0"+Math.max(6,spaMin(st.spa.close)/60-4)).slice(-2)+":00"}spaChanged(1);$("mine").querySelector('[data-spa="'+k+'"]').focus()}
+  else if(k==="on"){var id=t.getAttribute("data-id");if(!t.checked&&spaMenu().filter(function(x){return !x.off}).length<=1){t.checked=true;say("Keep at least one session on the menu.");return}
+   if(t.checked)delete st.spa.off[id];else st.spa.off[id]=1;spaChanged(1);var el=$("mine").querySelector('[data-spa="on"][data-id="'+id+'"]');if(el)el.focus()}
+  else if(k==="price"){var p=parseFloat(t.value);if(!(p>0)){t.value=spaMenu().filter(function(x){return x.id===t.getAttribute("data-id")})[0].price;return}
+   st.spa.price[t.getAttribute("data-id")]=p/spaCur().rate;spaChanged(0)}});
+$("mine").addEventListener("submit",function(e){e.preventDefault();var f=e.target,n=f.n.value.trim(),p=parseFloat(f.p.value),k=f.k.value,d=+f.d.value,err=$("add-err");
+  if(n.length<2){err.textContent="Give the session a name.";f.n.focus();return}
+  if(!(p>0)){err.textContent="Add a price.";f.p.focus();return}
+  st.spa.extra.push({id:"my-"+Date.now().toString(36),name:n,category:k,duration:d,price:p/spaCur().rate,moods:CAT_MOODS[k]||["calm"],popular:true,
+   short:"A "+d+"-minute "+k.toLowerCase()+" session from your own menu.",description:n+": a "+d+"-minute "+k.toLowerCase()+" session, added to the menu by you.",benefits:[],pairs:[],art:CAT_ART[k]||CAT_ART.Massage});
+  spaChanged(1);say(n+" added to the menu.");var nf=$("mine").querySelector('.add-svc [name="n"]');if(nf)nf.focus()});
+
 /* ---------------- frame + mount ---------------- */
 function phone(inner){return '<div class="phone dev"><div class="screen"><span class="island" aria-hidden="true"></span><div class="toasts" data-toasts aria-hidden="true"></div><div class="scr" data-scroll>'+inner+'</div></div></div>'}
 var PS={};C.forEach(function(c){PS[c.id]=P[c.id].init()});
@@ -1200,6 +1406,7 @@ function renderTools(){
   $("sw").innerHTML=c.pal.map(function(p){var on=st.acc[c.id]===p[1];return '<button type="button" role="radio" style="--c:'+p[1]+'" data-sw="'+p[1]+'" aria-checked="'+on+'" aria-label="'+p[0]+'" title="'+p[0]+'" tabindex="'+(on?0:-1)+'"></button>'}).join("");
   $("biz2").value=st.name;$("biz2").placeholder=c.name;$("biz").value=st.name;$("biz-clear").hidden=!st.name;
   $("hint").innerHTML=c.hint;
+  renderMine();
   renderSides();
 }
 function renderSides(){
@@ -1212,6 +1419,7 @@ function renderNumbers(){
   countTo($("n-price"),t.total,function(v){return fmt(rnd(v,cur==="USD"?50:250000),cur)});
   $("n-price2").textContent=SHOW_IDR?(other==="USD"?"International: "+fmt(o.total,"USD"):"Local rate: "+fmt(o.total,"IDR")):"Billed in USD";
   $("n-time").textContent="≈ "+t.weeks+" weeks";
+  $("n-time2").textContent=c.ready?"set up from the ready-made app, one feedback week":"kick-off to launch, one feedback week";
   countTo($("n-hours"),t.savedHours,function(v){return "≈ "+Math.round(v)+" h / mo"});
   $("n-hours2").textContent="for a team of "+TEAM[st.team].l;
   countTo($("n-value"),t.value,function(v){return "≈ "+fmtShort(v,cur)});
@@ -1233,7 +1441,8 @@ var shown={};
 function countTo(el,to,f){var key=el.id,from=shown[key]!=null?shown[key]:to;shown[key]=to;if(reduce||from===to){el.textContent=f(to);return}var t0=performance.now();(function step(now){var k=Math.min(1,Math.max(0,(now-t0)/600)),e=1-Math.pow(1-k,3);el.textContent=f(from+(to-from)*e);if(k<1)requestAnimationFrame(step)})(t0)}
 function updateWA(){
   var c=C[st.c],adds=c.opt.filter(function(o){return st.add[c.id][o[0]]}).map(function(o){return o[2]||LIB[o[0]].n});
-  var msg="Hi Nathasjja, I tried the "+c.tab.toLowerCase()+" concept on kriya.systems as \""+nameOf(c)+"\""+(adds.length?" with "+adds.join(", "):"")+". Team of "+TEAM[st.team].l+". Can we talk about building the real one?";
+  var extra=c.id==="spa"&&SPA?" Menu of "+spaMenu().filter(function(x){return !x.off}).length+" sessions in "+st.spa.cur+", open "+st.spa.open+" to "+st.spa.close+(st.spa.first?", "+st.spa.first+"% off first visits":"")+".":"";
+  var msg="Hi Nathasjja, I tried the "+c.tab.toLowerCase()+" concept on kriya.systems as \""+nameOf(c)+"\""+(adds.length?" with "+adds.join(", "):"")+". Team of "+TEAM[st.team].l+"."+extra+" Can we talk about "+(c.ready?"setting it up":"building the real one")+"?";
   var url="https://wa.me/6281339021014?text="+encodeURIComponent(msg);$("close-wa").href=url;$("nav-wa").href=url;
   $("close-l").textContent="Seen "+nameOf(c)+" in one?";
 }
@@ -1244,12 +1453,12 @@ function select(i,opts){opts=opts||{};st.c=i;badge=0;st.show="guest";persist();r
 }
 $("picks").addEventListener("click",function(e){var b=e.target.closest("[data-c]");if(b)select(+b.getAttribute("data-c"),{scroll:true})});
 $("picks").addEventListener("keydown",function(e){var n=C.length,i=st.c;if(e.key==="ArrowRight"||e.key==="ArrowDown")i=(i+1)%n;else if(e.key==="ArrowLeft"||e.key==="ArrowUp")i=(i-1+n)%n;else return;e.preventDefault();select(i,{focus:true})});
-function setName(v,from){st.name=v.slice(0,24);if(from!=="biz")$("biz").value=st.name;if(from!=="biz2")$("biz2").value=st.name;$("biz-clear").hidden=!st.name;applyName(document);updateWA();persist()}
+function setName(v,from){st.name=v.slice(0,24);if(from!=="biz")$("biz").value=st.name;if(from!=="biz2")$("biz2").value=st.name;$("biz-clear").hidden=!st.name;applyName(document);updateWA();persist();spaSync()}
 $("biz").addEventListener("input",function(e){setName(e.target.value,"biz")});
 $("biz").addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();$("try").scrollIntoView({behavior:reduce?"auto":"smooth"})}});
 $("biz2").addEventListener("input",function(e){setName(e.target.value,"biz2")});
 $("biz-clear").addEventListener("click",function(){setName("","x");$("biz").focus()});
-function setAcc(hex){st.acc[C[st.c].id]=hex;persist();applyAccent();renderTools();$("sw").querySelector('[data-sw="'+hex+'"]').focus()}
+function setAcc(hex){st.acc[C[st.c].id]=hex;persist();applyAccent();renderTools();spaSync();$("sw").querySelector('[data-sw="'+hex+'"]').focus()}
 $("sw").addEventListener("click",function(e){var b=e.target.closest("[data-sw]");if(b)setAcc(b.getAttribute("data-sw"))});
 $("sw").addEventListener("keydown",function(e){var c=C[st.c],i=c.pal.findIndex(function(p){return p[1]===st.acc[c.id]}),n=c.pal.length;if(e.key==="ArrowRight"||e.key==="ArrowDown")i=(i+1)%n;else if(e.key==="ArrowLeft"||e.key==="ArrowUp")i=(i-1+n)%n;else return;e.preventDefault();setAcc(c.pal[i][1])});
 $("sides").addEventListener("click",function(e){var b=e.target.closest("[data-side]");if(!b)return;st.show=b.getAttribute("data-side");badge=0;renderSides();$("sides").querySelector('[data-side="'+st.show+'"]').focus()});
@@ -1258,6 +1467,7 @@ $("team").addEventListener("click",function(e){var b=e.target.closest("[data-tea
 $("cur").addEventListener("click",function(e){var b=e.target.closest("[data-cur]");if(!b)return;st.cur=b.getAttribute("data-cur");shown={};persist();renderPicks();renderNumbers();$("cur").querySelector('[data-cur="'+st.cur+'"]').focus()});
 $("addons").addEventListener("click",function(e){var b=e.target.closest("[data-add]");if(!b)return;var c=C[st.c],id=b.getAttribute("data-add");st.add[c.id][id]=!st.add[c.id][id];persist();renderPicks();renderNumbers();
   if(c.id==="dining"&&id==="i18n"){if(!st.add.dining.i18n)PS.dining.lang="en";paint("g","*")}
+  if(c.id==="spa")spaSync();
   $("addons").querySelector('[data-add="'+id+'"]').focus()});
 function hookConsent(){if(window.KriyaConsent)window.KriyaConsent.on(function(v){if(v==="all")persist()})}
 if(window.KriyaConsent)hookConsent();else addEventListener("load",hookConsent);

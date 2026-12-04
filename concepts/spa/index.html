@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" class="booting">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Book a session</title>
+  <meta name="description" content="Book a massage, facial or sauna in two taps. See real open times, pay at the spa." />
+  <meta name="theme-color" content="#F6F1EA" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121814" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Book" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=4" />
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/" aria-label="Home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <ellipse cx="16" cy="13" rx="5.5" ry="10" fill="currentColor" opacity=".9"/>
+        <ellipse cx="16" cy="13" rx="5.5" ry="10" fill="currentColor" opacity=".45" transform="rotate(-48 16 22)"/>
+        <ellipse cx="16" cy="13" rx="5.5" ry="10" fill="currentColor" opacity=".45" transform="rotate(48 16 22)"/>
+      </svg>
+      <span class="brand-word"></span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#/rewards" data-nav="rewards" class="wide">Rewards</a>
+      <a href="#/gift" data-nav="gift" class="wide">Gift cards</a>
+      <a href="#/me" data-nav="me"><span data-icon="user"></span>My visits</a>
+      <a class="btn btn-primary btn-sm topbook" href="#/">Book now</a>
+    </nav>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <div class="toast-wrap" id="toasts" role="status" aria-live="polite"></div>
+  <div class="sheet-root" id="sheet" hidden></div>
+
+  <noscript><p class="noscript">This booking app needs JavaScript.</p></noscript>
+
+  <!-- settings.js is the only file to change for a new spa. -->
+  <script src="js/settings.js?v=4"></script>
+  <script src="js/store.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "Book a session",
+  "short_name": "Book",
+  "description": "Book a massage, facial or sauna in two taps.",
+  "start_url": "./#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F1EA",
+  "theme_color": "#2F4A3A",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Book a session", "url": "./#/" },
+    { "name": "My visits", "url": "./#/me" }
+  ]
+}
